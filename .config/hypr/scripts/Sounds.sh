@@ -8,6 +8,7 @@ mute=false          # Set to true to mute the system sounds.
 # Mute individual sounds here.
 muteScreenshots=false
 muteVolume=false
+muteScreenrecord=false
 
 # Exit if the system sounds are muted.
 if [[ "$mute" = true ]]; then
@@ -20,13 +21,18 @@ if [[ "$1" == "--screenshot" ]]; then
         exit 0
     fi
     soundoption="screen-capture.*"
+elif [[ "$1" == "--screenrecord" ]]; then
+    if [[ "$muteScreenrecord" = true ]]; then
+        exit 0
+    fi
+    soundoption="message.*"
 elif [[ "$1" == "--volume" ]]; then
     if [[ "$muteVolume" = true ]]; then
         exit 0
     fi
     soundoption="audio-volume-change.*"
 else
-    echo -e "Available sounds: --screenshot, --volume"
+    echo -e "Available sounds: --screenshot, --screenrecord, --volume"
     exit 0
 fi
 

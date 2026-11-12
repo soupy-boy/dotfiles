@@ -53,6 +53,10 @@ export PATH="/usr/lib/emscripten:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 
+# Proton VPN: force protun-smart backend and verbose debug logging
+export PROTON_VPN_FEATURE_FLAG_LinuxProtunOnly=true
+export PROTON_VPN_DEBUG=true
+
 # aliases
 alias config="git --git-dir=$HOME/.dotfiles --work-tree=$HOME"
 

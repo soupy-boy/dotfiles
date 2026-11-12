@@ -40,3 +40,12 @@ hl.env("LIBVA_DRIVER_NAME", "nvidia")
 hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
 hl.env("GBM_BACKEND", "nvidia-drm")
 
+-- Enable NVIDIA Shader Disk Cache
+hl.env("__GL_SHADER_DISK_CACHE", "1")
+
+-- Set the cache size limit to 10 GB (in bytes)
+hl.env("__GL_SHADER_DISK_CACHE_SIZE", "10737418240")
+
+-- Ensure it continues using your correct XDG path
+hl.env("__GL_SHADER_DISK_CACHE_PATH", "$HOME/.cache/nvidia/GLCache")
+

@@ -67,6 +67,13 @@ hl.bind(mainMod .. " + ALT + Print", hl.dsp.exec_cmd(scriptsDir .. "/ScreenShot.
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd(scriptsDir .. "/ScreenShot.sh --swappy"))
 
 -------------------------------------------------
+-- SCREEN RECORDING
+-------------------------------------------------
+
+hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(scriptsDir .. "/ScreenRecord.sh"))
+hl.bind(mainMod .. " + CTRL + R", hl.dsp.exec_cmd(scriptsDir .. "/ScreenRecord.sh --screen"))
+
+-------------------------------------------------
 -- ROFI LAUNCHER
 -------------------------------------------------
 
